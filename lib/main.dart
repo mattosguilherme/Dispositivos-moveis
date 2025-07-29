@@ -1,31 +1,27 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  tiposDeDados();
-  estruturaDeControles();
-  print(helloWordld("Joao"));
-  print(ehPar(2));
-  listasEMapas();
-  runApp(const MyApp());
-
-  runApp(const MyApp());
-}
-
-void tiposDeDados() {
-  int idade = 25;
-  double altura = 1.85;
   String nome = "Joao";
+  int idade = 22;
+  double altura = 1.85;
   bool ativo = true;
 
-  print('--- Tipos de Dados ---');
+  print('- Tipos de Dados -');
+  print('Nome: $nome');
   print('Idade: $idade');
   print('Altura: $altura');
-  print('Nome: $nome');
   print('Ativo: $ativo');
+
+  estruturaDeControles();
+  print('Ativo: $ativo');
+  print('Ativo: $ativo');
+  ApresentarAlunoId(nome, idade, ativo);
+  listasEMapas();
+  runApp(const MyApp());
 }
 
 void estruturaDeControles() {
-  int idade = 17;
+  int idade = 15;
 
   print('--- Estrutura de controle --- ');
   if (idade >= 18) {
@@ -35,24 +31,26 @@ void estruturaDeControles() {
   }
 }
 
-String helloWordId(String nome) {
-  return 'Ola, $nome!';
-}
-
-bool ehPar(int numero) {
-  return numero % 2 == 0;
+String ApresentarAlunoId(String Aluno, int Idade, bool aprendendoFluter) {
+  return "Olá, meu nome é $Aluno, tenho $Idade anos e estou aprendendo fluter: $aprendendoFluter";
 }
 
 void listasEMapas() {
   print('--- Listas e Mapas ---');
 
-  List<int> numeros = [1, 2, 3];
-  numeros.forEach((numero) => print("Numero é: $numero"));
+  List<String> linguagensFavoritas = ['Python', 'Java', 'C'];
+  linguagensFavoritas.forEach(
+    (linguagem) => print("Linguagem favorita: $linguagem"),
+  );
 
-  Map<String, String> capital = {" Brasil": "Brasilia", "França": "Paris"};
+  Map<String, int> horasEstudo = {
+    'Matemática Discreta': 60,
+    'Banco de Dados': 45,
+    'Redes de Computadores': 45,
+  };
 
-  capital.forEach((pais, cidade) {
-    print('A capital de $pais é $cidade');
+  horasEstudo.forEach((materia, horas) {
+    print('Você estudou $horas horas de $materia');
   });
 }
 
